@@ -1,0 +1,34 @@
+﻿body {
+    font-family: Arial;
+    margin: 40px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 200px;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+    button:hover {
+        background-color: #45a049;
+    }
+
+#result {
+    width: 300px;
+    height: 60px;
+    margin-top: 10px;
+}
