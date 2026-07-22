@@ -12,14 +12,14 @@ namespace BL.Shared
         public enum ActionType
         {
             [Display(Name = "+")]
-            Add,
+            Add = 1,
             [Display(Name = "-")]
-            Subtract,
+            Subtract = 2,
             [Display(Name = "*")]
-            Multiply,
+            Multiply = 3,
             [Display(Name = "/")]
-            Divide,
-            ChainWords,
+            Divide = 4,
+            ChainWords = 5,
         }
     }
 }

@@ -25,6 +25,19 @@
 
         const data = await response.json();
         document.getElementById("result").value = data.result;
+
+        const list = document.getElementById("lastActions");
+        list.innerHTML = "";
+
+        data.lastActions.forEach(a => {
+            const li = document.createElement("li");
+            const date = new Date(a.createdAt).toLocaleString();
+           
+            li.textContent = `Result: ${a.result }, Create Date:${date } `;
+            list.appendChild(li);
+        });
+        const box = document.getElementById("actionCount");
+        box.textContent = `Total Actions: ${data.countMonthActions}`;
     } catch (error) {
         document.getElementById("result").value = "Error: " + err.message;
     }
